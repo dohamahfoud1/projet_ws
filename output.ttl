@@ -1,0 +1,1789 @@
+@prefix ex: <http://example.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+ex:Cwurdata_1 a ex:Cwurdata ;
+    ex:alumni_employment 9 ;
+    ex:citations 1 ;
+    ex:country "USA" ;
+    ex:influence 1 ;
+    ex:institution "Harvard University" ;
+    ex:national_rank 1 ;
+    ex:patents 5 ;
+    ex:publications 1 ;
+    ex:quality_of_education 7 ;
+    ex:quality_of_faculty 1 ;
+    ex:score "100.0"^^xsd:float ;
+    ex:world_rank 1 ;
+    ex:year 2012 .
+
+ex:Cwurdata_10 a ex:Cwurdata ;
+    ex:alumni_employment 52 ;
+    ex:citations 3 ;
+    ex:country "USA" ;
+    ex:influence 5 ;
+    ex:institution "University of California, Berkeley" ;
+    ex:national_rank 8 ;
+    ex:patents 16 ;
+    ex:publications 6 ;
+    ex:quality_of_education 16 ;
+    ex:quality_of_faculty 6 ;
+    ex:score "78.55"^^xsd:float ;
+    ex:world_rank 10 ;
+    ex:year 2012 .
+
+ex:Cwurdata_11 a ex:Cwurdata ;
+    ex:alumni_employment 26 ;
+    ex:citations 28 ;
+    ex:country "USA" ;
+    ex:influence 20 ;
+    ex:institution "University of Chicago" ;
+    ex:national_rank 9 ;
+    ex:patents 101 ;
+    ex:publications 34 ;
+    ex:quality_of_education 15 ;
+    ex:quality_of_faculty 8 ;
+    ex:score "73.82"^^xsd:float ;
+    ex:world_rank 11 ;
+    ex:year 2012 .
+
+ex:Cwurdata_12 a ex:Cwurdata ;
+    ex:alumni_employment 42 ;
+    ex:citations 16 ;
+    ex:country "USA" ;
+    ex:influence 21 ;
+    ex:institution "Cornell University" ;
+    ex:national_rank 10 ;
+    ex:patents 10 ;
+    ex:publications 22 ;
+    ex:quality_of_education 21 ;
+    ex:quality_of_faculty 14 ;
+    ex:score "73.69"^^xsd:float ;
+    ex:world_rank 12 ;
+    ex:year 2012 .
+
+ex:Cwurdata_13 a ex:Cwurdata ;
+    ex:alumni_employment 16 ;
+    ex:citations 8 ;
+    ex:country "USA" ;
+    ex:influence 10 ;
+    ex:institution "University of Pennsylvania" ;
+    ex:national_rank 11 ;
+    ex:patents 9 ;
+    ex:publications 9 ;
+    ex:quality_of_education 31 ;
+    ex:quality_of_faculty 24 ;
+    ex:score "73.64"^^xsd:float ;
+    ex:world_rank 13 ;
+    ex:year 2012 .
+
+ex:Cwurdata_14 a ex:Cwurdata ;
+    ex:alumni_employment 19 ;
+    ex:citations 23 ;
+    ex:country "Japan" ;
+    ex:influence 19 ;
+    ex:institution "University of Tokyo" ;
+    ex:national_rank 1 ;
+    ex:patents 3 ;
+    ex:publications 8 ;
+    ex:quality_of_education 32 ;
+    ex:quality_of_faculty 31 ;
+    ex:relatedTo_country ex:Education_Expenditure_Supplementary_Data_bce1c17699e605f8bd8b79b21d038f53 ;
+    ex:score "69.49"^^xsd:float ;
+    ex:world_rank 14 ;
+    ex:year 2012 .
+
+ex:Cwurdata_15 a ex:Cwurdata ;
+    ex:alumni_employment 77 ;
+    ex:citations 9 ;
+    ex:country "USA" ;
+    ex:influence 9 ;
+    ex:institution "Johns Hopkins University" ;
+    ex:national_rank 12 ;
+    ex:patents 7 ;
+    ex:publications 11 ;
+    ex:quality_of_education 34 ;
+    ex:quality_of_faculty 20 ;
+    ex:score "66.94"^^xsd:float ;
+    ex:world_rank 15 ;
+    ex:year 2012 .
+
+ex:Cwurdata_16 a ex:Cwurdata ;
+    ex:alumni_employment 66 ;
+    ex:citations 44 ;
+    ex:country "Switzerland" ;
+    ex:influence 51 ;
+    ex:institution "Swiss Federal Institute of Technology in Zurich" ;
+    ex:national_rank 1 ;
+    ex:patents 34 ;
+    ex:publications 40 ;
+    ex:quality_of_education 26 ;
+    ex:quality_of_faculty 11 ;
+    ex:relatedTo_country ex:Education_Expenditure_Supplementary_Data_54b07da3b0c7d242a121d851ae1610ef ;
+    ex:score "66.69"^^xsd:float ;
+    ex:world_rank 16 ;
+    ex:year 2012 .
+
+ex:Cwurdata_17 a ex:Cwurdata ;
+    ex:alumni_employment 38 ;
+    ex:citations 43 ;
+    ex:country "Japan" ;
+    ex:influence 36 ;
+    ex:institution "Kyoto University" ;
+    ex:national_rank 2 ;
+    ex:patents 23 ;
+    ex:publications 25 ;
+    ex:quality_of_education 42 ;
+    ex:quality_of_faculty 19 ;
+    ex:relatedTo_country ex:Education_Expenditure_Supplementary_Data_bce1c17699e605f8bd8b79b21d038f53 ;
+    ex:score "65.76"^^xsd:float ;
+    ex:world_rank 17 ;
+    ex:year 2012 .
+
+ex:Cwurdata_18 a ex:Cwurdata ;
+    ex:alumni_employment 101 ;
+    ex:citations 101 ;
+    ex:country "Israel" ;
+    ex:influence 67 ;
+    ex:institution "Weizmann Institute of Science" ;
+    ex:national_rank 1 ;
+    ex:patents 29 ;
+    ex:publications 101 ;
+    ex:quality_of_education 4 ;
+    ex:quality_of_faculty 22 ;
+    ex:relatedTo_country ex:Education_Expenditure_Supplementary_Data_843e4868c3c280e0c756b13328f19c34 ;
+    ex:score "65.09"^^xsd:float ;
+    ex:world_rank 18 ;
+    ex:year 2012 .
+
+ex:Cwurdata_19 a ex:Cwurdata ;
+    ex:alumni_employment 59 ;
+    ex:citations 6 ;
+    ex:country "USA" ;
+    ex:influence 11 ;
+    ex:institution "University of California, Los Angeles" ;
+    ex:national_rank 13 ;
+    ex:patents 13 ;
+    ex:publications 3 ;
+    ex:quality_of_education 62 ;
+    ex:quality_of_faculty 23 ;
+    ex:score "64.05"^^xsd:float ;
+    ex:world_rank 19 ;
+    ex:year 2012 .
+
+ex:Cwurdata_2 a ex:Cwurdata ;
+    ex:alumni_employment 17 ;
+    ex:citations 4 ;
+    ex:country "USA" ;
+    ex:influence 4 ;
+    ex:institution "Massachusetts Institute of Technology" ;
+    ex:national_rank 2 ;
+    ex:patents 1 ;
+    ex:publications 12 ;
+    ex:quality_of_education 9 ;
+    ex:quality_of_faculty 3 ;
+    ex:score "91.67"^^xsd:float ;
+    ex:world_rank 2 ;
+    ex:year 2012 .
+
+ex:Cwurdata_20 a ex:Cwurdata ;
+    ex:alumni_employment 101 ;
+    ex:citations 10 ;
+    ex:country "USA" ;
+    ex:influence 8 ;
+    ex:institution "University of California, San Diego" ;
+    ex:national_rank 14 ;
+    ex:patents 22 ;
+    ex:publications 10 ;
+    ex:quality_of_education 61 ;
+    ex:quality_of_faculty 15 ;
+    ex:score "63.11"^^xsd:float ;
+    ex:world_rank 20 ;
+    ex:year 2012 .
+
+ex:Cwurdata_21 a ex:Cwurdata ;
+    ex:alumni_employment 101 ;
+    ex:citations 96 ;
+    ex:country "USA" ;
+    ex:influence 28 ;
+    ex:institution "Rockefeller University" ;
+    ex:national_rank 15 ;
+    ex:patents 101 ;
+    ex:publications 101 ;
+    ex:quality_of_education 1 ;
+    ex:quality_of_faculty 16 ;
+    ex:score "61.74"^^xsd:float ;
+    ex:world_rank 21 ;
+    ex:year 2012 .
+
+ex:Cwurdata_22 a ex:Cwurdata ;
+    ex:alumni_employment 93 ;
+    ex:citations 101 ;
+    ex:country "Israel" ;
+    ex:influence 91 ;
+    ex:institution "Hebrew University of Jerusalem" ;
+    ex:national_rank 2 ;
+    ex:patents 28 ;
+    ex:publications 101 ;
+    ex:quality_of_education 24 ;
+    ex:quality_of_faculty 13 ;
+    ex:relatedTo_country ex:Education_Expenditure_Supplementary_Data_843e4868c3c280e0c756b13328f19c34 ;
+    ex:score "60.76"^^xsd:float ;
+    ex:world_rank 22 ;
+    ex:year 2012 .
+
+ex:Cwurdata_23 a ex:Cwurdata ;
+    ex:alumni_employment 75 ;
+    ex:citations 34 ;
+    ex:country "USA" ;
+    ex:influence 24 ;
+    ex:institution "New York University" ;
+    ex:national_rank 16 ;
+    ex:patents 62 ;
+    ex:publications 42 ;
+    ex:quality_of_education 89 ;
+    ex:quality_of_faculty 17 ;
+    ex:score "60.55"^^xsd:float ;
+    ex:world_rank 23 ;
+    ex:year 2012 .
+
+ex:Cwurdata_24 a ex:Cwurdata ;
+    ex:alumni_employment 101 ;
+    ex:citations 13 ;
+    ex:country "USA" ;
+    ex:influence 3 ;
+    ex:institution "University of California, San Francisco" ;
+    ex:national_rank 17 ;
+    ex:patents 33 ;
+    ex:publications 19 ;
+    ex:quality_of_education 101 ;
+    ex:quality_of_faculty 21 ;
+    ex:score "59.7"^^xsd:float ;
+    ex:world_rank 24 ;
+    ex:year 2012 .
+
+ex:Cwurdata_25 a ex:Cwurdata ;
+    ex:alumni_employment 63 ;
+    ex:citations 21 ;
+    ex:country "USA" ;
+    ex:influence 30 ;
+    ex:institution "University of Wisconsin–Madison" ;
+    ex:national_rank 18 ;
+    ex:patents 21 ;
+    ex:publications 17 ;
+    ex:quality_of_education 64 ;
+    ex:quality_of_faculty 33 ;
+    ex:score "59.66"^^xsd:float ;
+    ex:world_rank 25 ;
+    ex:year 2012 .
+
+ex:Cwurdata_26 a ex:Cwurdata ;
+    ex:alumni_employment 101 ;
+    ex:citations 39 ;
+    ex:country "USA" ;
+    ex:influence 71 ;
+    ex:institution "University of Illinois at Urbana–Champaign" ;
+    ex:national_rank 19 ;
+    ex:patents 44 ;
+    ex:publications 35 ;
+    ex:quality_of_education 82 ;
+    ex:quality_of_faculty 18 ;
+    ex:score "59.0"^^xsd:float ;
+    ex:world_rank 26 ;
+    ex:year 2012 .
+
+ex:Cwurdata_27 a ex:Cwurdata ;
+    ex:alumni_employment 43 ;
+    ex:citations 12 ;
+    ex:country "USA" ;
+    ex:influence 15 ;
+    ex:institution "Duke University" ;
+    ex:national_rank 20 ;
+    ex:patents 20 ;
+    ex:publications 20 ;
+    ex:quality_of_education 65 ;
+    ex:quality_of_faculty 55 ;
+    ex:score "58.37"^^xsd:float ;
+    ex:world_rank 27 ;
+    ex:year 2012 .
+
+ex:Cwurdata_28 a ex:Cwurdata ;
+    ex:alumni_employment 73 ;
+    ex:citations 29 ;
+    ex:country "United Kingdom" ;
+    ex:influence 26 ;
+    ex:institution "Imperial College London" ;
+    ex:national_rank 3 ;
+    ex:patents 41 ;
+    ex:publications 26 ;
+    ex:quality_of_education 84 ;
+    ex:quality_of_faculty 35 ;
+    ex:relatedTo_country ex:Education_Expenditure_Supplementary_Data_9e18476f4792ae6d3c4beba729f91396 ;
+    ex:score "57.53"^^xsd:float ;
+    ex:world_rank 28 ;
+    ex:year 2012 .
+
+ex:Cwurdata_29 a ex:Cwurdata ;
+    ex:alumni_employment 101 ;
+    ex:citations 84 ;
+    ex:country "USA" ;
+    ex:influence 43 ;
+    ex:institution "University of Texas Southwestern Medical Center" ;
+    ex:national_rank 21 ;
+    ex:patents 101 ;
+    ex:publications 101 ;
+    ex:quality_of_education 19 ;
+    ex:quality_of_faculty 32 ;
+    ex:score "56.43"^^xsd:float ;
+    ex:world_rank 29 ;
+    ex:year 2012 .
+
+ex:Cwurdata_3 a ex:Cwurdata ;
+    ex:alumni_employment 11 ;
+    ex:citations 2 ;
+    ex:country "USA" ;
+    ex:influence 2 ;
+    ex:institution "Stanford University" ;
+    ex:national_rank 3 ;
+    ex:patents 15 ;
+    ex:publications 4 ;
+    ex:quality_of_education 17 ;
+    ex:quality_of_faculty 5 ;
+    ex:score "89.5"^^xsd:float ;
+    ex:world_rank 3 ;
+    ex:year 2012 .
+
+ex:Cwurdata_30 a ex:Cwurdata ;
+    ex:alumni_employment 78 ;
+    ex:citations 40 ;
+    ex:country "USA" ;
+    ex:influence 47 ;
+    ex:institution "University of Texas at Austin" ;
+    ex:national_rank 22 ;
+    ex:patents 57 ;
+    ex:publications 41 ;
+    ex:quality_of_education 101 ;
+    ex:quality_of_faculty 27 ;
+    ex:score "56.18"^^xsd:float ;
+    ex:world_rank 30 ;
+    ex:year 2012 .
+
+ex:Cwurdata_31 a ex:Cwurdata ;
+    ex:alumni_employment 101 ;
+    ex:citations 33 ;
+    ex:country "United Kingdom" ;
+    ex:influence 23 ;
+    ex:institution "University College London" ;
+    ex:national_rank 4 ;
+    ex:patents 86 ;
+    ex:publications 27 ;
+    ex:quality_of_education 35 ;
+    ex:quality_of_faculty 45 ;
+    ex:relatedTo_country ex:Education_Expenditure_Supplementary_Data_9e18476f4792ae6d3c4beba729f91396 ;
+    ex:score "55.21"^^xsd:float ;
+    ex:world_rank 31 ;
+    ex:year 2012 .
+
+ex:Cwurdata_32 a ex:Cwurdata ;
+    ex:alumni_employment 101 ;
+    ex:citations 51 ;
+    ex:country "Japan" ;
+    ex:influence 44 ;
+    ex:institution "Osaka University" ;
+    ex:national_rank 3 ;
+    ex:patents 11 ;
+    ex:publications 39 ;
+    ex:quality_of_education 77 ;
+    ex:quality_of_faculty 44 ;
+    ex:relatedTo_country ex:Education_Expenditure_Supplementary_Data_bce1c17699e605f8bd8b79b21d038f53 ;
+    ex:score "54.43"^^xsd:float ;
+    ex:world_rank 32 ;
+    ex:year 2012 .
+
+ex:Cwurdata_33 a ex:Cwurdata ;
+    ex:alumni_employment 32 ;
+    ex:citations 20 ;
+    ex:country "USA" ;
+    ex:influence 25 ;
+    ex:institution "Northwestern University" ;
+    ex:national_rank 23 ;
+    ex:patents 35 ;
+    ex:publications 24 ;
+    ex:quality_of_education 101 ;
+    ex:quality_of_faculty 101 ;
+    ex:score "54.4"^^xsd:float ;
+    ex:world_rank 33 ;
+    ex:year 2012 .
+
+ex:Cwurdata_34 a ex:Cwurdata ;
+    ex:alumni_employment 60 ;
+    ex:citations 7 ;
+    ex:country "USA" ;
+    ex:influence 17 ;
+    ex:institution "University of Michigan, Ann Arbor" ;
+    ex:national_rank 24 ;
+    ex:patents 8 ;
+    ex:publications 2 ;
+    ex:quality_of_education 68 ;
+    ex:quality_of_faculty 101 ;
+    ex:score "53.72"^^xsd:float ;
+    ex:world_rank 34 ;
+    ex:year 2012 .
+
+ex:Cwurdata_35 a ex:Cwurdata ;
+    ex:alumni_employment 101 ;
+    ex:citations 18 ;
+    ex:country "Canada" ;
+    ex:influence 14 ;
+    ex:institution "University of Toronto" ;
+    ex:national_rank 1 ;
+    ex:patents 101 ;
+    ex:publications 7 ;
+    ex:quality_of_education 101 ;
+    ex:quality_of_faculty 34 ;
+    ex:relatedTo_country ex:Education_Expenditure_Supplementary_Data_5ebf28c8317b44adf4450f0910c42924,
+        ex:Education_Expenditure_Supplementary_Data_875587c46a205f3d3f11213f20db2ed3 ;
+    ex:score "53.43"^^xsd:float ;
+    ex:world_rank 35 ;
+    ex:year 2012 .
+
+ex:Cwurdata_36 a ex:Cwurdata ;
+    ex:alumni_employment 86 ;
+    ex:citations 31 ;
+    ex:country "USA" ;
+    ex:influence 29 ;
+    ex:institution "University of North Carolina at Chapel Hill" ;
+    ex:national_rank 25 ;
+    ex:patents 29 ;
+    ex:publications 31 ;
+    ex:quality_of_education 101 ;
+    ex:quality_of_faculty 56 ;
+    ex:score "53.09"^^xsd:float ;
+    ex:world_rank 36 ;
+    ex:year 2012 .
+
+ex:Cwurdata_37 a ex:Cwurdata ;
+    ex:alumni_employment 62 ;
+    ex:citations 30 ;
+    ex:country "USA" ;
+    ex:influence 18 ;
+    ex:institution "Washington University in St. Louis" ;
+    ex:national_rank 26 ;
+    ex:patents 14 ;
+    ex:publications 32 ;
+    ex:quality_of_education 74 ;
+    ex:quality_of_faculty 101 ;
+    ex:score "52.9"^^xsd:float ;
+    ex:world_rank 37 ;
+    ex:year 2012 .
+
+ex:Cwurdata_38 a ex:Cwurdata ;
+    ex:alumni_employment 101 ;
+    ex:citations 67 ;
+    ex:country "USA" ;
+    ex:influence 52 ;
+    ex:institution "University of Utah" ;
+    ex:national_rank 27 ;
+    ex:patents 12 ;
+    ex:publications 74 ;
+    ex:quality_of_education 92 ;
+    ex:quality_of_faculty 41 ;
+    ex:score "52.64"^^xsd:float ;
+    ex:world_rank 38 ;
+    ex:year 2012 .
+
+ex:Cwurdata_39 a ex:Cwurdata ;
+    ex:alumni_employment 101 ;
+    ex:citations 5 ;
+    ex:country "USA" ;
+    ex:influence 7 ;
+    ex:institution "University of Washington - Seattle" ;
+    ex:national_rank 28 ;
+    ex:patents 101 ;
+    ex:publications 5 ;
+    ex:quality_of_education 101 ;
+    ex:quality_of_faculty 40 ;
+    ex:score "52.25"^^xsd:float ;
+    ex:world_rank 39 ;
+    ex:year 2012 .
+
+ex:Cwurdata_4 a ex:Cwurdata ;
+    ex:alumni_employment 24 ;
+    ex:citations 11 ;
+    ex:country "United Kingdom" ;
+    ex:influence 16 ;
+    ex:institution "University of Cambridge" ;
+    ex:national_rank 1 ;
+    ex:patents 50 ;
+    ex:publications 16 ;
+    ex:quality_of_education 10 ;
+    ex:quality_of_faculty 4 ;
+    ex:relatedTo_country ex:Education_Expenditure_Supplementary_Data_9e18476f4792ae6d3c4beba729f91396 ;
+    ex:score "86.17"^^xsd:float ;
+    ex:world_rank 4 ;
+    ex:year 2012 .
+
+ex:Cwurdata_40 a ex:Cwurdata ;
+    ex:alumni_employment 101 ;
+    ex:citations 36 ;
+    ex:country "USA" ;
+    ex:influence 72 ;
+    ex:institution "University of California, Santa Barbara" ;
+    ex:national_rank 29 ;
+    ex:patents 101 ;
+    ex:publications 68 ;
+    ex:quality_of_education 101 ;
+    ex:quality_of_faculty 28 ;
+    ex:score "52.15"^^xsd:float ;
+    ex:world_rank 40 ;
+    ex:year 2012 .
+
+ex:Cwurdata_41 a ex:Cwurdata ;
+    ex:alumni_employment 91 ;
+    ex:citations 47 ;
+    ex:country "Canada" ;
+    ex:influence 39 ;
+    ex:institution "McGill University" ;
+    ex:national_rank 2 ;
+    ex:patents 101 ;
+    ex:publications 33 ;
+    ex:quality_of_education 70 ;
+    ex:quality_of_faculty 54 ;
+    ex:relatedTo_country ex:Education_Expenditure_Supplementary_Data_5ebf28c8317b44adf4450f0910c42924,
+        ex:Education_Expenditure_Supplementary_Data_875587c46a205f3d3f11213f20db2ed3 ;
+    ex:score "51.72"^^xsd:float ;
+    ex:world_rank 41 ;
+    ex:year 2012 .
+
+ex:Cwurdata_42 a ex:Cwurdata ;
+    ex:alumni_employment 70 ;
+    ex:citations 58 ;
+    ex:country "USA" ;
+    ex:influence 101 ;
+    ex:institution "Purdue University, West Lafayette" ;
+    ex:national_rank 30 ;
+    ex:patents 19 ;
+    ex:publications 61 ;
+    ex:quality_of_education 95 ;
+    ex:quality_of_faculty 49 ;
+    ex:score "51.66"^^xsd:float ;
+    ex:world_rank 42 ;
+    ex:year 2012 .
+
+ex:Cwurdata_43 a ex:Cwurdata ;
+    ex:alumni_employment 81 ;
+    ex:citations 61 ;
+    ex:country "USA" ;
+    ex:influence 101 ;
+    ex:institution "Carnegie Mellon University" ;
+    ex:national_rank 31 ;
+    ex:patents 101 ;
+    ex:publications 101 ;
+    ex:quality_of_education 30 ;
+    ex:quality_of_faculty 26 ;
+    ex:score "51.6"^^xsd:float ;
+    ex:world_rank 43 ;
+    ex:year 2012 .
+
+ex:Cwurdata_44 a ex:Cwurdata ;
+    ex:alumni_employment 101 ;
+    ex:citations 32 ;
+    ex:country "USA" ;
+    ex:influence 48 ;
+    ex:institution "University of Southern California" ;
+    ex:national_rank 32 ;
+    ex:patents 23 ;
+    ex:publications 46 ;
+    ex:quality_of_education 101 ;
+    ex:quality_of_faculty 63 ;
+    ex:score "51.38"^^xsd:float ;
+    ex:world_rank 44 ;
+    ex:year 2012 .
+
+ex:Cwurdata_45 a ex:Cwurdata ;
+    ex:alumni_employment 101 ;
+    ex:citations 25 ;
+    ex:country "USA" ;
+    ex:influence 40 ;
+    ex:institution "University of California, Davis" ;
+    ex:national_rank 33 ;
+    ex:patents 32 ;
+    ex:publications 23 ;
+    ex:quality_of_education 79 ;
+    ex:quality_of_faculty 92 ;
+    ex:score "51.06"^^xsd:float ;
+    ex:world_rank 45 ;
+    ex:year 2012 .
+
+ex:Cwurdata_46 a ex:Cwurdata ;
+    ex:alumni_employment 88 ;
+    ex:citations 56 ;
+    ex:country "USA" ;
+    ex:influence 54 ;
+    ex:institution "University of Colorado Boulder" ;
+    ex:national_rank 34 ;
+    ex:patents 101 ;
+    ex:publications 71 ;
+    ex:quality_of_education 83 ;
+    ex:quality_of_faculty 48 ;
+    ex:score "50.68"^^xsd:float ;
+    ex:world_rank 46 ;
+    ex:year 2012 .
+
+ex:Cwurdata_47 a ex:Cwurdata ;
+    ex:alumni_employment 101 ;
+    ex:citations 52 ;
+    ex:country "USA" ;
+    ex:influence 57 ;
+    ex:institution "University of California, Irvine" ;
+    ex:national_rank 35 ;
+    ex:patents 65 ;
+    ex:publications 59 ;
+    ex:quality_of_education 101 ;
+    ex:quality_of_faculty 38 ;
+    ex:score "50.64"^^xsd:float ;
+    ex:world_rank 47 ;
+    ex:year 2012 .
+
+ex:Cwurdata_48 a ex:Cwurdata ;
+    ex:alumni_employment 101 ;
+    ex:citations 101 ;
+    ex:country "France" ;
+    ex:influence 96 ;
+    ex:institution "University of Paris-Sud" ;
+    ex:national_rank 1 ;
+    ex:patents 101 ;
+    ex:publications 73 ;
+    ex:quality_of_education 48 ;
+    ex:quality_of_faculty 25 ;
+    ex:relatedTo_country ex:Education_Expenditure_Supplementary_Data_87000457e602b9c50a165b30a40ea76e,
+        ex:Education_Expenditure_Supplementary_Data_a5b70b2558c775b4884b3c837ed4236e ;
+    ex:score "50.44"^^xsd:float ;
+    ex:world_rank 48 ;
+    ex:year 2012 .
+
+ex:Cwurdata_49 a ex:Cwurdata ;
+    ex:alumni_employment 101 ;
+    ex:citations 17 ;
+    ex:country "USA" ;
+    ex:influence 31 ;
+    ex:institution "University of Minnesota, Twin Cities" ;
+    ex:national_rank 36 ;
+    ex:patents 84 ;
+    ex:publications 18 ;
+    ex:quality_of_education 101 ;
+    ex:quality_of_faculty 85 ;
+    ex:score "50.3"^^xsd:float ;
+    ex:world_rank 49 ;
+    ex:year 2012 .
+
+ex:Cwurdata_5 a ex:Cwurdata ;
+    ex:alumni_employment 29 ;
+    ex:citations 22 ;
+    ex:country "USA" ;
+    ex:influence 22 ;
+    ex:institution "California Institute of Technology" ;
+    ex:national_rank 4 ;
+    ex:patents 18 ;
+    ex:publications 37 ;
+    ex:quality_of_education 2 ;
+    ex:quality_of_faculty 7 ;
+    ex:score "85.21"^^xsd:float ;
+    ex:world_rank 5 ;
+    ex:year 2012 .
+
+ex:Cwurdata_50 a ex:Cwurdata ;
+    ex:alumni_employment 101 ;
+    ex:citations 45 ;
+    ex:country "USA" ;
+    ex:influence 42 ;
+    ex:institution "University of Arizona" ;
+    ex:national_rank 37 ;
+    ex:patents 27 ;
+    ex:publications 45 ;
+    ex:quality_of_education 101 ;
+    ex:quality_of_faculty 88 ;
+    ex:score "50.29"^^xsd:float ;
+    ex:world_rank 50 ;
+    ex:year 2012 .
+
+ex:Cwurdata_6 a ex:Cwurdata ;
+    ex:alumni_employment 14 ;
+    ex:citations 26 ;
+    ex:country "USA" ;
+    ex:influence 33 ;
+    ex:institution "Princeton University" ;
+    ex:national_rank 5 ;
+    ex:patents 101 ;
+    ex:publications 53 ;
+    ex:quality_of_education 8 ;
+    ex:quality_of_faculty 2 ;
+    ex:score "82.5"^^xsd:float ;
+    ex:world_rank 6 ;
+    ex:year 2012 .
+
+ex:Cwurdata_7 a ex:Cwurdata ;
+    ex:alumni_employment 28 ;
+    ex:citations 19 ;
+    ex:country "United Kingdom" ;
+    ex:influence 13 ;
+    ex:institution "University of Oxford" ;
+    ex:national_rank 2 ;
+    ex:patents 26 ;
+    ex:publications 15 ;
+    ex:quality_of_education 13 ;
+    ex:quality_of_faculty 9 ;
+    ex:relatedTo_country ex:Education_Expenditure_Supplementary_Data_9e18476f4792ae6d3c4beba729f91396 ;
+    ex:score "82.34"^^xsd:float ;
+    ex:world_rank 7 ;
+    ex:year 2012 .
+
+ex:Cwurdata_8 a ex:Cwurdata ;
+    ex:alumni_employment 31 ;
+    ex:citations 15 ;
+    ex:country "USA" ;
+    ex:influence 6 ;
+    ex:institution "Yale University" ;
+    ex:national_rank 6 ;
+    ex:patents 66 ;
+    ex:publications 14 ;
+    ex:quality_of_education 14 ;
+    ex:quality_of_faculty 12 ;
+    ex:score "79.14"^^xsd:float ;
+    ex:world_rank 8 ;
+    ex:year 2012 .
+
+ex:Cwurdata_9 a ex:Cwurdata ;
+    ex:alumni_employment 21 ;
+    ex:citations 14 ;
+    ex:country "USA" ;
+    ex:influence 12 ;
+    ex:institution "Columbia University" ;
+    ex:national_rank 7 ;
+    ex:patents 5 ;
+    ex:publications 13 ;
+    ex:quality_of_education 23 ;
+    ex:quality_of_faculty 10 ;
+    ex:score "78.86"^^xsd:float ;
+    ex:world_rank 9 ;
+    ex:year 2012 .
+
+ex:Education_Expenditure_Supplementary_Data_049df077926fb215917ec2b20a61abfb a ex:Education_Expenditure_Supplementary_Data ;
+    ex:2005 "4.4"^^xsd:float ;
+    ex:2009 "5.5"^^xsd:float ;
+    ex:2010 "5.6"^^xsd:float ;
+    ex:2011 "5.9"^^xsd:float ;
+    ex:country "  Brazil" ;
+    ex:direct_expenditure_type "Public" ;
+    ex:institute_type "All Institutions " .
+
+ex:Education_Expenditure_Supplementary_Data_052d686d66f56e9324ea11d5032b69a4 a ex:Education_Expenditure_Supplementary_Data ;
+    ex:2000 "4.2"^^xsd:float ;
+    ex:2005 "3.3"^^xsd:float ;
+    ex:2009 "4.1"^^xsd:float ;
+    ex:2010 "4.3"^^xsd:float ;
+    ex:2011 "3.9"^^xsd:float ;
+    ex:country "Chile" ;
+    ex:direct_expenditure_type "Public" ;
+    ex:institute_type "All Institutions " .
+
+ex:Education_Expenditure_Supplementary_Data_11c221569e9d1ad141779833ca323b71 a ex:Education_Expenditure_Supplementary_Data ;
+    ex:1995 "4.6"^^xsd:float ;
+    ex:2000 "4.0"^^xsd:float ;
+    ex:2005 "3.7"^^xsd:float ;
+    ex:2009 "4.1"^^xsd:float ;
+    ex:2010 "4.0"^^xsd:float ;
+    ex:2011 "3.8"^^xsd:float ;
+    ex:country "Slovak Republic" ;
+    ex:direct_expenditure_type "Public" ;
+    ex:institute_type "All Institutions " .
+
+ex:Education_Expenditure_Supplementary_Data_133ebe8637827411210da11bbb3cbc0f a ex:Education_Expenditure_Supplementary_Data ;
+    ex:2000 "3.2"^^xsd:float ;
+    ex:2005 "2.7"^^xsd:float ;
+    ex:2009 "3.3"^^xsd:float ;
+    ex:2010 "2.9"^^xsd:float ;
+    ex:2011 "2.7"^^xsd:float ;
+    ex:country "Chile" ;
+    ex:direct_expenditure_type "Public" ;
+    ex:institute_type "Elementary and Secondary Institutions " .
+
+ex:Education_Expenditure_Supplementary_Data_135900a1b7bec927ef72f287b5aa2040 a ex:Education_Expenditure_Supplementary_Data ;
+    ex:1995 "5.0"^^xsd:float ;
+    ex:2000 "4.6"^^xsd:float ;
+    ex:2005 "4.9"^^xsd:float ;
+    ex:2009 "5.3"^^xsd:float ;
+    ex:2010 "5.1"^^xsd:float ;
+    ex:2011 "4.7"^^xsd:float ;
+    ex:country "United States" ;
+    ex:direct_expenditure_type "Public" ;
+    ex:institute_type "All Institutions " .
+
+ex:Education_Expenditure_Supplementary_Data_14b2162906f618d6ca79d52a35d71f09 a ex:Education_Expenditure_Supplementary_Data ;
+    ex:1995 "3.8"^^xsd:float ;
+    ex:2000 "3.7"^^xsd:float ;
+    ex:2005 "3.5"^^xsd:float ;
+    ex:2009 "3.8"^^xsd:float ;
+    ex:2010 "3.5"^^xsd:float ;
+    ex:2011 "3.5"^^xsd:float ;
+    ex:country "Austria" ;
+    ex:direct_expenditure_type "Public" ;
+    ex:institute_type "Elementary and Secondary Institutions " .
+
+ex:Education_Expenditure_Supplementary_Data_2ff9eca0c6831ff2b5d1d6565c5095d3 a ex:Education_Expenditure_Supplementary_Data ;
+    ex:1995 "4.5"^^xsd:float ;
+    ex:2000 "4.3"^^xsd:float ;
+    ex:2005 "4.2"^^xsd:float ;
+    ex:2009 "4.5"^^xsd:float ;
+    ex:2011 "4.4"^^xsd:float ;
+    ex:country "Germany" ;
+    ex:direct_expenditure_type "Public" ;
+    ex:institute_type "All Institutions " .
+
+ex:Education_Expenditure_Supplementary_Data_3e99fcc386e699340d041f77e3efaebf a ex:Education_Expenditure_Supplementary_Data ;
+    ex:1995 "6.6"^^xsd:float ;
+    ex:2000 "6.3"^^xsd:float ;
+    ex:2005 "6.2"^^xsd:float ;
+    ex:2009 "6.6"^^xsd:float ;
+    ex:2010 "6.3"^^xsd:float ;
+    ex:2011 "6.2"^^xsd:float ;
+    ex:country "Sweden" ;
+    ex:direct_expenditure_type "Public" ;
+    ex:institute_type "All Institutions " .
+
+ex:Education_Expenditure_Supplementary_Data_467ada7bf83b2215c8262836b5c367a7 a ex:Education_Expenditure_Supplementary_Data ;
+    ex:1995 "2.9"^^xsd:float ;
+    ex:2000 "2.9"^^xsd:float ;
+    ex:2005 "2.8"^^xsd:float ;
+    ex:2009 "2.9"^^xsd:float ;
+    ex:2011 "2.8"^^xsd:float ;
+    ex:country "Germany" ;
+    ex:direct_expenditure_type "Public" ;
+    ex:institute_type "Elementary and Secondary Institutions " .
+
+ex:Education_Expenditure_Supplementary_Data_4e0d5b59a01d26fdd5e26b64281c5105 a ex:Education_Expenditure_Supplementary_Data ;
+    ex:1995 "6.5"^^xsd:float ;
+    ex:2000 "6.4"^^xsd:float ;
+    ex:2005 "6.8"^^xsd:float ;
+    ex:2009 "7.5"^^xsd:float ;
+    ex:2010 "7.6"^^xsd:float ;
+    ex:2011 "7.5"^^xsd:float ;
+    ex:country "Denmark" ;
+    ex:direct_expenditure_type "Public" ;
+    ex:institute_type "All Institutions " .
+
+ex:Education_Expenditure_Supplementary_Data_4f7cd61969f91734716eb4cd896e2826 a ex:Education_Expenditure_Supplementary_Data ;
+    ex:1995 "4.5"^^xsd:float ;
+    ex:2000 "4.6"^^xsd:float ;
+    ex:2005 "4.3"^^xsd:float ;
+    ex:2009 "4.5"^^xsd:float ;
+    ex:2010 "4.6"^^xsd:float ;
+    ex:2011 "4.3"^^xsd:float ;
+    ex:country "Australia" ;
+    ex:direct_expenditure_type "Public" ;
+    ex:institute_type "All Institutions " .
+
+ex:Education_Expenditure_Supplementary_Data_582d99ade67dd0eb6daa462d5fe10b1a a ex:Education_Expenditure_Supplementary_Data ;
+    ex:1995 "3.5"^^xsd:float ;
+    ex:2000 "3.4"^^xsd:float ;
+    ex:2005 "3.5"^^xsd:float ;
+    ex:2009 "3.7"^^xsd:float ;
+    ex:2010 "3.7"^^xsd:float ;
+    ex:2011 "3.6"^^xsd:float ;
+    ex:country "OECD Average" ;
+    ex:direct_expenditure_type "Public" ;
+    ex:institute_type "Elementary and Secondary Institutions " .
+
+ex:Education_Expenditure_Supplementary_Data_64db1b7ef48d9c9e30df13b3d47323fd a ex:Education_Expenditure_Supplementary_Data ;
+    ex:1995 "5.0"^^xsd:float ;
+    ex:2000 "5.1"^^xsd:float ;
+    ex:2005 "5.8"^^xsd:float ;
+    ex:2009 "6.4"^^xsd:float ;
+    ex:2010 "6.4"^^xsd:float ;
+    ex:2011 "6.4"^^xsd:float ;
+    ex:country "Belgium" ;
+    ex:direct_expenditure_type "Public" ;
+    ex:institute_type "All Institutions " .
+
+ex:Education_Expenditure_Supplementary_Data_664107987975db24e67fd3b5f9881866 a ex:Education_Expenditure_Supplementary_Data ;
+    ex:1995 "5.2"^^xsd:float ;
+    ex:2000 "5.2"^^xsd:float ;
+    ex:2005 "5.4"^^xsd:float ;
+    ex:2009 "5.0"^^xsd:float ;
+    ex:2010 "5.0"^^xsd:float ;
+    ex:2011 "4.8"^^xsd:float ;
+    ex:country "Poland" ;
+    ex:direct_expenditure_type "Public" ;
+    ex:institute_type "All Institutions " .
+
+ex:Education_Expenditure_Supplementary_Data_7eef5b60de3cd880a986ec0bb4ee1a45 a ex:Education_Expenditure_Supplementary_Data ;
+    ex:1995 "4.8"^^xsd:float ;
+    ex:2000 "4.2"^^xsd:float ;
+    ex:2005 "4.1"^^xsd:float ;
+    ex:2009 "4.2"^^xsd:float ;
+    ex:2010 "4.1"^^xsd:float ;
+    ex:2011 "4.4"^^xsd:float ;
+    ex:country "Czech Republic" ;
+    ex:direct_expenditure_type "Public" ;
+    ex:institute_type "All Institutions " .
+
+ex:Education_Expenditure_Supplementary_Data_8134e1829f1c59ac0c9c52d7931e2258 a ex:Education_Expenditure_Supplementary_Data ;
+    ex:1995 "4.6"^^xsd:float ;
+    ex:2000 "4.3"^^xsd:float ;
+    ex:2005 "4.6"^^xsd:float ;
+    ex:2009 "5.3"^^xsd:float ;
+    ex:2010 "5.4"^^xsd:float ;
+    ex:2011 "5.3"^^xsd:float ;
+    ex:country "Netherlands" ;
+    ex:direct_expenditure_type "Public" ;
+    ex:institute_type "All Institutions " .
+
+ex:Education_Expenditure_Supplementary_Data_858a9202eb74b66d4c1072929bc43809 a ex:Education_Expenditure_Supplementary_Data ;
+    ex:1995 "3.7"^^xsd:float ;
+    ex:2000 "3.7"^^xsd:float ;
+    ex:2005 "4.0"^^xsd:float ;
+    ex:country "Greece" ;
+    ex:direct_expenditure_type "Public" ;
+    ex:institute_type "All Institutions " .
+
+ex:Education_Expenditure_Supplementary_Data_8c5207a1be1152b9805929a362ffd4d3 a ex:Education_Expenditure_Supplementary_Data ;
+    ex:1995 "4.9"^^xsd:float ;
+    ex:2000 "4.9"^^xsd:float ;
+    ex:2005 "5.0"^^xsd:float ;
+    ex:2009 "5.4"^^xsd:float ;
+    ex:2010 "5.4"^^xsd:float ;
+    ex:2011 "5.3"^^xsd:float ;
+    ex:country "OECD Average" ;
+    ex:direct_expenditure_type "Public" ;
+    ex:institute_type "All Institutions " .
+
+ex:Education_Expenditure_Supplementary_Data_969f8855b0e702d26dfe976f76a808f0 a ex:Education_Expenditure_Supplementary_Data ;
+    ex:1995 "3.4"^^xsd:float ;
+    ex:2000 "3.0"^^xsd:float ;
+    ex:2005 "3.8"^^xsd:float ;
+    ex:2009 "4.7"^^xsd:float ;
+    ex:2010 "4.1"^^xsd:float ;
+    ex:2011 "3.9"^^xsd:float ;
+    ex:country "  Russian Federation" ;
+    ex:direct_expenditure_type "Public" ;
+    ex:institute_type "All Institutions " .
+
+ex:Education_Expenditure_Supplementary_Data_98dc0ba0c67dbf4f968f0e35d1d771c4 a ex:Education_Expenditure_Supplementary_Data ;
+    ex:1995 "4.7"^^xsd:float ;
+    ex:2000 "4.1"^^xsd:float ;
+    ex:2005 "4.3"^^xsd:float ;
+    ex:2009 "6.0"^^xsd:float ;
+    ex:2010 "6.0"^^xsd:float ;
+    ex:2011 "5.7"^^xsd:float ;
+    ex:country "Ireland" ;
+    ex:direct_expenditure_type "Public" ;
+    ex:institute_type "All Institutions " .
+
+ex:Education_Expenditure_Supplementary_Data_9ad5544da26ea2adadea32bb28d658a6 a ex:Education_Expenditure_Supplementary_Data ;
+    ex:1995 "3.2"^^xsd:float ;
+    ex:2000 "3.7"^^xsd:float ;
+    ex:2005 "3.4"^^xsd:float ;
+    ex:2009 "3.6"^^xsd:float ;
+    ex:2010 "3.7"^^xsd:float ;
+    ex:2011 "3.5"^^xsd:float ;
+    ex:country "Australia" ;
+    ex:direct_expenditure_type "Public" ;
+    ex:institute_type "Elementary and Secondary Institutions " .
+
+ex:Education_Expenditure_Supplementary_Data_9b6d08a7819562dcf5f941628398ccf7 a ex:Education_Expenditure_Supplementary_Data ;
+    ex:1995 "2.8"^^xsd:float ;
+    ex:2000 "2.7"^^xsd:float ;
+    ex:2005 "2.5"^^xsd:float ;
+    ex:country "Greece" ;
+    ex:direct_expenditure_type "Public" ;
+    ex:institute_type "Elementary and Secondary Institutions " .
+
+ex:Education_Expenditure_Supplementary_Data_a141732e45bc1e5bdaf82e7365759b8e a ex:Education_Expenditure_Supplementary_Data ;
+    ex:2005 "4.7"^^xsd:float ;
+    ex:2009 "5.9"^^xsd:float ;
+    ex:2010 "5.6"^^xsd:float ;
+    ex:2011 "5.2"^^xsd:float ;
+    ex:country "Estonia" ;
+    ex:direct_expenditure_type "Public" ;
+    ex:institute_type "All Institutions " .
+
+ex:Education_Expenditure_Supplementary_Data_a55dfaafa6191aa7a9cdd932ddf571eb a ex:Education_Expenditure_Supplementary_Data ;
+    ex:1995 "4.5"^^xsd:float ;
+    ex:2000 "5.7"^^xsd:float ;
+    ex:2005 "7.2"^^xsd:float ;
+    ex:2009 "7.3"^^xsd:float ;
+    ex:2010 "7.0"^^xsd:float ;
+    ex:2011 "6.9"^^xsd:float ;
+    ex:country "Iceland" ;
+    ex:direct_expenditure_type "Public" ;
+    ex:institute_type "All Institutions " .
+
+ex:Education_Expenditure_Supplementary_Data_a63fcfea7cd313fb2cb2a4254229df1e a ex:Education_Expenditure_Supplementary_Data ;
+    ex:1995 "2.2"^^xsd:float ;
+    ex:2000 "3.4"^^xsd:float ;
+    ex:country "Turkey" ;
+    ex:direct_expenditure_type "Public" ;
+    ex:institute_type "All Institutions " .
+
+ex:Education_Expenditure_Supplementary_Data_ab10fc2544a1ecf5ae5bc08e68fb1cfb a ex:Education_Expenditure_Supplementary_Data ;
+    ex:1995 "4.2"^^xsd:float ;
+    ex:2000 "4.1"^^xsd:float ;
+    ex:2005 "4.4"^^xsd:float ;
+    ex:2009 "4.7"^^xsd:float ;
+    ex:2010 "4.7"^^xsd:float ;
+    ex:2011 "4.3"^^xsd:float ;
+    ex:country "Denmark" ;
+    ex:direct_expenditure_type "Public" ;
+    ex:institute_type "Elementary and Secondary Institutions " .
+
+ex:Education_Expenditure_Supplementary_Data_b1d98ca4cb2e2fca880542535d3881b6 a ex:Education_Expenditure_Supplementary_Data ;
+    ex:1995 "4.2"^^xsd:float ;
+    ex:2000 "3.5"^^xsd:float ;
+    ex:2005 "3.8"^^xsd:float ;
+    ex:2009 "4.1"^^xsd:float ;
+    ex:2010 "4.1"^^xsd:float ;
+    ex:2011 "4.1"^^xsd:float ;
+    ex:country "Finland" ;
+    ex:direct_expenditure_type "Public" ;
+    ex:institute_type "Elementary and Secondary Institutions " .
+
+ex:Education_Expenditure_Supplementary_Data_b5a010293414e6020d071f6e4b10f4b6 a ex:Education_Expenditure_Supplementary_Data ;
+    ex:2005 "3.5"^^xsd:float ;
+    ex:2009 "4.1"^^xsd:float ;
+    ex:2010 "3.9"^^xsd:float ;
+    ex:2011 "3.3"^^xsd:float ;
+    ex:country "Estonia" ;
+    ex:direct_expenditure_type "Public" ;
+    ex:institute_type "Elementary and Secondary Institutions " .
+
+ex:Education_Expenditure_Supplementary_Data_b70b13efe8f60ef5a179714c18dcad54 a ex:Education_Expenditure_Supplementary_Data ;
+    ex:2005 "5.3"^^xsd:float ;
+    ex:2009 "5.3"^^xsd:float ;
+    ex:2010 "5.2"^^xsd:float ;
+    ex:2011 "5.3"^^xsd:float ;
+    ex:country "Slovenia" ;
+    ex:direct_expenditure_type "Public" ;
+    ex:institute_type "All Institutions " .
+
+ex:Education_Expenditure_Supplementary_Data_b81457b0e7d68373f06a6b68b28d81f5 a ex:Education_Expenditure_Supplementary_Data ;
+    ex:1995 "3.6"^^xsd:float ;
+    ex:2000 "4.3"^^xsd:float ;
+    ex:2005 "4.3"^^xsd:float ;
+    ex:2009 "4.9"^^xsd:float ;
+    ex:2010 "4.8"^^xsd:float ;
+    ex:2011 "4.9"^^xsd:float ;
+    ex:country "Korea, Republic of" ;
+    ex:direct_expenditure_type "Public" ;
+    ex:institute_type "All Institutions " .
+
+ex:Education_Expenditure_Supplementary_Data_c9b049c03eebdf5af6d730ad8422de9b a ex:Education_Expenditure_Supplementary_Data ;
+    ex:1995 "4.3"^^xsd:float ;
+    ex:country "Luxembourg" ;
+    ex:direct_expenditure_type "Public" ;
+    ex:institute_type "All Institutions " .
+
+ex:Education_Expenditure_Supplementary_Data_ca1a36eeb945ac5243d7cc66b99777d9 a ex:Education_Expenditure_Supplementary_Data ;
+    ex:1995 "4.6"^^xsd:float ;
+    ex:2000 "4.7"^^xsd:float ;
+    ex:2005 "5.3"^^xsd:float ;
+    ex:2009 "5.0"^^xsd:float ;
+    ex:2010 "5.1"^^xsd:float ;
+    ex:2011 "5.0"^^xsd:float ;
+    ex:country "Mexico" ;
+    ex:direct_expenditure_type "Public" ;
+    ex:institute_type "All Institutions " .
+
+ex:Education_Expenditure_Supplementary_Data_d1a115d14a28ac6138c23456795201d3 a ex:Education_Expenditure_Supplementary_Data ;
+    ex:1995 "3.4"^^xsd:float ;
+    ex:2000 "3.4"^^xsd:float ;
+    ex:2005 "3.9"^^xsd:float ;
+    ex:2009 "4.3"^^xsd:float ;
+    ex:2010 "4.3"^^xsd:float ;
+    ex:2011 "4.3"^^xsd:float ;
+    ex:country "Belgium" ;
+    ex:direct_expenditure_type "Public" ;
+    ex:institute_type "Elementary and Secondary Institutions " .
+
+ex:Education_Expenditure_Supplementary_Data_dc0ad8e1adc40d4efad0250ef05b4d60 a ex:Education_Expenditure_Supplementary_Data ;
+    ex:1995 "6.6"^^xsd:float ;
+    ex:2000 "5.5"^^xsd:float ;
+    ex:2005 "5.9"^^xsd:float ;
+    ex:2009 "6.3"^^xsd:float ;
+    ex:2010 "6.4"^^xsd:float ;
+    ex:2011 "6.3"^^xsd:float ;
+    ex:country "Finland" ;
+    ex:direct_expenditure_type "Public" ;
+    ex:institute_type "All Institutions " .
+
+ex:Education_Expenditure_Supplementary_Data_dc6271ec1e635c34b42cf5974b92e0a5 a ex:Education_Expenditure_Supplementary_Data ;
+    ex:1995 "4.5"^^xsd:float ;
+    ex:2000 "4.5"^^xsd:float ;
+    ex:2005 "4.3"^^xsd:float ;
+    ex:2009 "4.5"^^xsd:float ;
+    ex:2010 "4.3"^^xsd:float ;
+    ex:2011 "4.2"^^xsd:float ;
+    ex:country "Italy" ;
+    ex:direct_expenditure_type "Public" ;
+    ex:institute_type "All Institutions " .
+
+ex:Education_Expenditure_Supplementary_Data_df7ed8e686d118ebf90998176362b933 a ex:Education_Expenditure_Supplementary_Data ;
+    ex:1995 "3.4"^^xsd:float ;
+    ex:2000 "2.8"^^xsd:float ;
+    ex:2005 "2.7"^^xsd:float ;
+    ex:2009 "2.6"^^xsd:float ;
+    ex:2010 "2.6"^^xsd:float ;
+    ex:2011 "2.6"^^xsd:float ;
+    ex:country "Czech Republic" ;
+    ex:direct_expenditure_type "Public" ;
+    ex:institute_type "Elementary and Secondary Institutions " .
+
+ex:Education_Expenditure_Supplementary_Data_e00b973d9623a67c476135ba9d6a3709 a ex:Education_Expenditure_Supplementary_Data ;
+    ex:1995 "5.3"^^xsd:float ;
+    ex:2000 "5.4"^^xsd:float ;
+    ex:2005 "5.2"^^xsd:float ;
+    ex:2009 "5.7"^^xsd:float ;
+    ex:2010 "5.6"^^xsd:float ;
+    ex:2011 "5.5"^^xsd:float ;
+    ex:country "Austria" ;
+    ex:direct_expenditure_type "Public" ;
+    ex:institute_type "All Institutions " .
+
+ex:Education_Expenditure_Supplementary_Data_e186be7b0038c8431a488156b8df06a2 a ex:Education_Expenditure_Supplementary_Data ;
+    ex:1995 "6.8"^^xsd:float ;
+    ex:2000 "5.8"^^xsd:float ;
+    ex:2005 "5.7"^^xsd:float ;
+    ex:2009 "6.1"^^xsd:float ;
+    ex:2010 "7.5"^^xsd:float ;
+    ex:2011 "7.3"^^xsd:float ;
+    ex:country "Norway" ;
+    ex:direct_expenditure_type "Public" ;
+    ex:institute_type "All Institutions " .
+
+ex:Education_Expenditure_Supplementary_Data_e95a3182bbe53b9c404f45b0016243e3 a ex:Education_Expenditure_Supplementary_Data ;
+    ex:1995 "5.3"^^xsd:float ;
+    ex:2000 "5.8"^^xsd:float ;
+    ex:2005 "5.2"^^xsd:float ;
+    ex:2009 "6.1"^^xsd:float ;
+    ex:2010 "6.0"^^xsd:float ;
+    ex:2011 "6.3"^^xsd:float ;
+    ex:country "New Zealand" ;
+    ex:direct_expenditure_type "Public" ;
+    ex:institute_type "All Institutions " .
+
+ex:Education_Expenditure_Supplementary_Data_ea035260f31e2ed36f5158add9305b7f a ex:Education_Expenditure_Supplementary_Data ;
+    ex:1995 "5.4"^^xsd:float ;
+    ex:2000 "5.6"^^xsd:float ;
+    ex:2005 "5.3"^^xsd:float ;
+    ex:2009 "5.5"^^xsd:float ;
+    ex:2010 "5.4"^^xsd:float ;
+    ex:2011 "5.1"^^xsd:float ;
+    ex:country "Portugal" ;
+    ex:direct_expenditure_type "Public" ;
+    ex:institute_type "All Institutions " .
+
+ex:Education_Expenditure_Supplementary_Data_ea17969f6de6328d838363ee3b2518e2 a ex:Education_Expenditure_Supplementary_Data ;
+    ex:1995 "4.8"^^xsd:float ;
+    ex:2000 "4.3"^^xsd:float ;
+    ex:2005 "4.1"^^xsd:float ;
+    ex:2009 "4.9"^^xsd:float ;
+    ex:2010 "4.8"^^xsd:float ;
+    ex:2011 "4.7"^^xsd:float ;
+    ex:country "Spain" ;
+    ex:direct_expenditure_type "Public" ;
+    ex:institute_type "All Institutions " .
+
+ex:Education_Expenditure_Supplementary_Data_ed6f9d04a93b4afd13946d766c010b88 a ex:Education_Expenditure_Supplementary_Data ;
+    ex:1995 "4.9"^^xsd:float ;
+    ex:2000 "4.4"^^xsd:float ;
+    ex:2005 "5.1"^^xsd:float ;
+    ex:2009 "4.8"^^xsd:float ;
+    ex:2010 "4.6"^^xsd:float ;
+    ex:2011 "4.4"^^xsd:float ;
+    ex:country "Hungary" ;
+    ex:direct_expenditure_type "Public" ;
+    ex:institute_type "All Institutions " .
+
+ex:Educational_Attainment_Supplementary_Data_Barro_Lee__Average_years_of_primary_schooling__age_15_19__female a ex:Educational_Attainment_Supplementary_Data ;
+    ex:1985 "0.83"^^xsd:float ;
+    ex:1990 "0.95"^^xsd:float ;
+    ex:1995 "1.26"^^xsd:float ;
+    ex:2000 "1.92"^^xsd:float ;
+    ex:2005 "1.01"^^xsd:float ;
+    ex:2010 "2.45"^^xsd:float ;
+    ex:country_name "Afghanistan" ;
+    ex:series_name "Barro-Lee: Average years of primary schooling, age 15-19, female" .
+
+ex:Educational_Attainment_Supplementary_Data_Barro_Lee__Average_years_of_primary_schooling__age_15_19__total a ex:Educational_Attainment_Supplementary_Data ;
+    ex:1985 "2.34"^^xsd:float ;
+    ex:1990 "2.22"^^xsd:float ;
+    ex:1995 "2.37"^^xsd:float ;
+    ex:2000 "3.83"^^xsd:float ;
+    ex:2005 "2.26"^^xsd:float ;
+    ex:2010 "3.55"^^xsd:float ;
+    ex:country_name "Afghanistan" ;
+    ex:series_name "Barro-Lee: Average years of primary schooling, age 15-19, total" .
+
+ex:Educational_Attainment_Supplementary_Data_Barro_Lee__Average_years_of_primary_schooling__age_15___female a ex:Educational_Attainment_Supplementary_Data ;
+    ex:1985 "0.33"^^xsd:float ;
+    ex:1990 "0.44"^^xsd:float ;
+    ex:1995 "0.57"^^xsd:float ;
+    ex:2000 "0.75"^^xsd:float ;
+    ex:2005 "0.86"^^xsd:float ;
+    ex:2010 "1.27"^^xsd:float ;
+    ex:country_name "Afghanistan" ;
+    ex:series_name "Barro-Lee: Average years of primary schooling, age 15+, female" .
+
+ex:Educational_Attainment_Supplementary_Data_Barro_Lee__Average_years_of_primary_schooling__age_15___total a ex:Educational_Attainment_Supplementary_Data ;
+    ex:1985 "1.03"^^xsd:float ;
+    ex:1990 "1.26"^^xsd:float ;
+    ex:1995 "1.54"^^xsd:float ;
+    ex:2000 "2.01"^^xsd:float ;
+    ex:2005 "2.18"^^xsd:float ;
+    ex:2010 "2.64"^^xsd:float ;
+    ex:country_name "Afghanistan" ;
+    ex:series_name "Barro-Lee: Average years of primary schooling, age 15+, total" .
+
+ex:Educational_Attainment_Supplementary_Data_Barro_Lee__Average_years_of_primary_schooling__age_20_24__female a ex:Educational_Attainment_Supplementary_Data ;
+    ex:1985 "0.54"^^xsd:float ;
+    ex:1990 "0.92"^^xsd:float ;
+    ex:1995 "0.94"^^xsd:float ;
+    ex:2000 "1.26"^^xsd:float ;
+    ex:2005 "2.0"^^xsd:float ;
+    ex:2010 "1.29"^^xsd:float ;
+    ex:country_name "Afghanistan" ;
+    ex:series_name "Barro-Lee: Average years of primary schooling, age 20-24, female" .
+
+ex:Educational_Attainment_Supplementary_Data_Barro_Lee__Average_years_of_primary_schooling__age_20_24__total a ex:Educational_Attainment_Supplementary_Data ;
+    ex:1985 "1.52"^^xsd:float ;
+    ex:1990 "2.51"^^xsd:float ;
+    ex:1995 "2.27"^^xsd:float ;
+    ex:2000 "2.48"^^xsd:float ;
+    ex:2005 "3.93"^^xsd:float ;
+    ex:2010 "2.64"^^xsd:float ;
+    ex:country_name "Afghanistan" ;
+    ex:series_name "Barro-Lee: Average years of primary schooling, age 20-24, total" .
+
+ex:Educational_Attainment_Supplementary_Data_Barro_Lee__Average_years_of_primary_schooling__age_25_29__female a ex:Educational_Attainment_Supplementary_Data ;
+    ex:1985 "0.44"^^xsd:float ;
+    ex:1990 "0.54"^^xsd:float ;
+    ex:1995 "0.92"^^xsd:float ;
+    ex:2000 "0.94"^^xsd:float ;
+    ex:2005 "1.26"^^xsd:float ;
+    ex:2010 "1.92"^^xsd:float ;
+    ex:country_name "Afghanistan" ;
+    ex:series_name "Barro-Lee: Average years of primary schooling, age 25-29, female" .
+
+ex:Educational_Attainment_Supplementary_Data_Barro_Lee__Average_years_of_primary_schooling__age_25_29__total a ex:Educational_Attainment_Supplementary_Data ;
+    ex:1985 "1.28"^^xsd:float ;
+    ex:1990 "1.52"^^xsd:float ;
+    ex:1995 "2.51"^^xsd:float ;
+    ex:2000 "2.27"^^xsd:float ;
+    ex:2005 "2.48"^^xsd:float ;
+    ex:2010 "3.93"^^xsd:float ;
+    ex:country_name "Afghanistan" ;
+    ex:series_name "Barro-Lee: Average years of primary schooling, age 25-29, total" .
+
+ex:Educational_Attainment_Supplementary_Data_Barro_Lee__Average_years_of_primary_schooling__age_25___female a ex:Educational_Attainment_Supplementary_Data ;
+    ex:1985 "0.17"^^xsd:float ;
+    ex:1990 "0.25"^^xsd:float ;
+    ex:1995 "0.37"^^xsd:float ;
+    ex:2000 "0.48"^^xsd:float ;
+    ex:2005 "0.63"^^xsd:float ;
+    ex:2010 "0.81"^^xsd:float ;
+    ex:country_name "Afghanistan" ;
+    ex:series_name "Barro-Lee: Average years of primary schooling, age 25+, female" .
+
+ex:Educational_Attainment_Supplementary_Data_Barro_Lee__Average_years_of_primary_schooling__age_25___total a ex:Educational_Attainment_Supplementary_Data ;
+    ex:1985 "0.66"^^xsd:float ;
+    ex:1990 "0.85"^^xsd:float ;
+    ex:1995 "1.14"^^xsd:float ;
+    ex:2000 "1.38"^^xsd:float ;
+    ex:2005 "1.69"^^xsd:float ;
+    ex:2010 "2.19"^^xsd:float ;
+    ex:country_name "Afghanistan" ;
+    ex:series_name "Barro-Lee: Average years of primary schooling, age 25+, total" .
+
+ex:Educational_Attainment_Supplementary_Data_Barro_Lee__Average_years_of_primary_schooling__age_30_34__female a ex:Educational_Attainment_Supplementary_Data ;
+    ex:1985 "0.22"^^xsd:float ;
+    ex:1990 "0.44"^^xsd:float ;
+    ex:1995 "0.54"^^xsd:float ;
+    ex:2000 "0.92"^^xsd:float ;
+    ex:2005 "0.94"^^xsd:float ;
+    ex:2010 "1.26"^^xsd:float ;
+    ex:country_name "Afghanistan" ;
+    ex:series_name "Barro-Lee: Average years of primary schooling, age 30-34, female" .
+
+ex:Educational_Attainment_Supplementary_Data_Barro_Lee__Average_years_of_primary_schooling__age_30_34__total a ex:Educational_Attainment_Supplementary_Data ;
+    ex:1985 "0.95"^^xsd:float ;
+    ex:1990 "1.28"^^xsd:float ;
+    ex:1995 "1.52"^^xsd:float ;
+    ex:2000 "2.51"^^xsd:float ;
+    ex:2005 "2.27"^^xsd:float ;
+    ex:2010 "2.48"^^xsd:float ;
+    ex:country_name "Afghanistan" ;
+    ex:series_name "Barro-Lee: Average years of primary schooling, age 30-34, total" .
+
+ex:Educational_Attainment_Supplementary_Data_Barro_Lee__Average_years_of_primary_schooling__age_35_39__female a ex:Educational_Attainment_Supplementary_Data ;
+    ex:1985 "0.22"^^xsd:float ;
+    ex:1990 "0.22"^^xsd:float ;
+    ex:1995 "0.44"^^xsd:float ;
+    ex:2000 "0.54"^^xsd:float ;
+    ex:2005 "0.92"^^xsd:float ;
+    ex:2010 "0.94"^^xsd:float ;
+    ex:country_name "Afghanistan" ;
+    ex:series_name "Barro-Lee: Average years of primary schooling, age 35-39, female" .
+
+ex:Educational_Attainment_Supplementary_Data_Barro_Lee__Average_years_of_primary_schooling__age_35_39__total a ex:Educational_Attainment_Supplementary_Data ;
+    ex:1985 "0.95"^^xsd:float ;
+    ex:1990 "0.95"^^xsd:float ;
+    ex:1995 "1.28"^^xsd:float ;
+    ex:2000 "1.52"^^xsd:float ;
+    ex:2005 "2.51"^^xsd:float ;
+    ex:2010 "2.27"^^xsd:float ;
+    ex:country_name "Afghanistan" ;
+    ex:series_name "Barro-Lee: Average years of primary schooling, age 35-39, total" .
+
+ex:Educational_Attainment_Supplementary_Data_Barro_Lee__Average_years_of_primary_schooling__age_40_44__female a ex:Educational_Attainment_Supplementary_Data ;
+    ex:1985 "0.06"^^xsd:float ;
+    ex:1990 "0.22"^^xsd:float ;
+    ex:1995 "0.22"^^xsd:float ;
+    ex:2000 "0.44"^^xsd:float ;
+    ex:2005 "0.54"^^xsd:float ;
+    ex:2010 "0.92"^^xsd:float ;
+    ex:country_name "Afghanistan" ;
+    ex:series_name "Barro-Lee: Average years of primary schooling, age 40-44, female" .
+
+ex:Educational_Attainment_Supplementary_Data_Barro_Lee__Average_years_of_primary_schooling__age_40_44__total a ex:Educational_Attainment_Supplementary_Data ;
+    ex:1985 "0.36"^^xsd:float ;
+    ex:1990 "0.95"^^xsd:float ;
+    ex:1995 "0.95"^^xsd:float ;
+    ex:2000 "1.28"^^xsd:float ;
+    ex:2005 "1.52"^^xsd:float ;
+    ex:2010 "2.51"^^xsd:float ;
+    ex:country_name "Afghanistan" ;
+    ex:series_name "Barro-Lee: Average years of primary schooling, age 40-44, total" .
+
+ex:Educational_Attainment_Supplementary_Data_Barro_Lee__Average_years_of_primary_schooling__age_45_49__female a ex:Educational_Attainment_Supplementary_Data ;
+    ex:1985 "0.06"^^xsd:float ;
+    ex:1990 "0.06"^^xsd:float ;
+    ex:1995 "0.22"^^xsd:float ;
+    ex:2000 "0.22"^^xsd:float ;
+    ex:2005 "0.44"^^xsd:float ;
+    ex:2010 "0.54"^^xsd:float ;
+    ex:country_name "Afghanistan" ;
+    ex:series_name "Barro-Lee: Average years of primary schooling, age 45-49, female" .
+
+ex:Educational_Attainment_Supplementary_Data_Barro_Lee__Average_years_of_primary_schooling__age_45_49__total a ex:Educational_Attainment_Supplementary_Data ;
+    ex:1985 "0.36"^^xsd:float ;
+    ex:1990 "0.36"^^xsd:float ;
+    ex:1995 "0.95"^^xsd:float ;
+    ex:2000 "0.95"^^xsd:float ;
+    ex:2005 "1.28"^^xsd:float ;
+    ex:2010 "1.52"^^xsd:float ;
+    ex:country_name "Afghanistan" ;
+    ex:series_name "Barro-Lee: Average years of primary schooling, age 45-49, total" .
+
+ex:Educational_Attainment_Supplementary_Data_Barro_Lee__Average_years_of_primary_schooling__age_50_54__female a ex:Educational_Attainment_Supplementary_Data ;
+    ex:1985 "0.02"^^xsd:float ;
+    ex:1990 "0.06"^^xsd:float ;
+    ex:1995 "0.06"^^xsd:float ;
+    ex:2000 "0.22"^^xsd:float ;
+    ex:2005 "0.22"^^xsd:float ;
+    ex:2010 "0.44"^^xsd:float ;
+    ex:country_name "Afghanistan" ;
+    ex:series_name "Barro-Lee: Average years of primary schooling, age 50-54, female" .
+
+ex:Educational_Attainment_Supplementary_Data_Barro_Lee__Average_years_of_primary_schooling__age_50_54__total a ex:Educational_Attainment_Supplementary_Data ;
+    ex:1985 "0.24"^^xsd:float ;
+    ex:1990 "0.36"^^xsd:float ;
+    ex:1995 "0.36"^^xsd:float ;
+    ex:2000 "0.95"^^xsd:float ;
+    ex:2005 "0.95"^^xsd:float ;
+    ex:2010 "1.28"^^xsd:float ;
+    ex:country_name "Afghanistan" ;
+    ex:series_name "Barro-Lee: Average years of primary schooling, age 50-54, total" .
+
+ex:Educational_Attainment_Supplementary_Data_Barro_Lee__Average_years_of_primary_schooling__age_55_59__female a ex:Educational_Attainment_Supplementary_Data ;
+    ex:1985 "0.02"^^xsd:float ;
+    ex:1990 "0.02"^^xsd:float ;
+    ex:1995 "0.06"^^xsd:float ;
+    ex:2000 "0.06"^^xsd:float ;
+    ex:2005 "0.22"^^xsd:float ;
+    ex:2010 "0.22"^^xsd:float ;
+    ex:country_name "Afghanistan" ;
+    ex:series_name "Barro-Lee: Average years of primary schooling, age 55-59, female" .
+
+ex:Educational_Attainment_Supplementary_Data_Barro_Lee__Average_years_of_primary_schooling__age_55_59__total a ex:Educational_Attainment_Supplementary_Data ;
+    ex:1985 "0.24"^^xsd:float ;
+    ex:1990 "0.24"^^xsd:float ;
+    ex:1995 "0.36"^^xsd:float ;
+    ex:2000 "0.36"^^xsd:float ;
+    ex:2005 "0.95"^^xsd:float ;
+    ex:2010 "0.95"^^xsd:float ;
+    ex:country_name "Afghanistan" ;
+    ex:series_name "Barro-Lee: Average years of primary schooling, age 55-59, total" .
+
+ex:Educational_Attainment_Supplementary_Data_Barro_Lee__Average_years_of_primary_schooling__age_60_64__female a ex:Educational_Attainment_Supplementary_Data ;
+    ex:1985 "0.01"^^xsd:float ;
+    ex:1990 "0.02"^^xsd:float ;
+    ex:1995 "0.02"^^xsd:float ;
+    ex:2000 "0.06"^^xsd:float ;
+    ex:2005 "0.06"^^xsd:float ;
+    ex:2010 "0.22"^^xsd:float ;
+    ex:country_name "Afghanistan" ;
+    ex:series_name "Barro-Lee: Average years of primary schooling, age 60-64, female" .
+
+ex:Educational_Attainment_Supplementary_Data_Barro_Lee__Average_years_of_primary_schooling__age_60_64__total a ex:Educational_Attainment_Supplementary_Data ;
+    ex:1985 "0.14"^^xsd:float ;
+    ex:1990 "0.24"^^xsd:float ;
+    ex:1995 "0.24"^^xsd:float ;
+    ex:2000 "0.36"^^xsd:float ;
+    ex:2005 "0.36"^^xsd:float ;
+    ex:2010 "0.95"^^xsd:float ;
+    ex:country_name "Afghanistan" ;
+    ex:series_name "Barro-Lee: Average years of primary schooling, age 60-64, total" .
+
+ex:Educational_Attainment_Supplementary_Data_Barro_Lee__Average_years_of_primary_schooling__age_65_69__female a ex:Educational_Attainment_Supplementary_Data ;
+    ex:1985 "0.01"^^xsd:float ;
+    ex:1990 "0.01"^^xsd:float ;
+    ex:1995 "0.02"^^xsd:float ;
+    ex:2000 "0.02"^^xsd:float ;
+    ex:2005 "0.06"^^xsd:float ;
+    ex:2010 "0.06"^^xsd:float ;
+    ex:country_name "Afghanistan" ;
+    ex:series_name "Barro-Lee: Average years of primary schooling, age 65-69, female" .
+
+ex:Educational_Attainment_Supplementary_Data_Barro_Lee__Average_years_of_primary_schooling__age_65_69__total a ex:Educational_Attainment_Supplementary_Data ;
+    ex:1985 "0.14"^^xsd:float ;
+    ex:1990 "0.14"^^xsd:float ;
+    ex:1995 "0.24"^^xsd:float ;
+    ex:2000 "0.24"^^xsd:float ;
+    ex:2005 "0.36"^^xsd:float ;
+    ex:2010 "0.36"^^xsd:float ;
+    ex:country_name "Afghanistan" ;
+    ex:series_name "Barro-Lee: Average years of primary schooling, age 65-69, total" .
+
+ex:Educational_Attainment_Supplementary_Data_Barro_Lee__Average_years_of_primary_schooling__age_70_74__female a ex:Educational_Attainment_Supplementary_Data ;
+    ex:1985 "0.01"^^xsd:float ;
+    ex:1990 "0.02"^^xsd:float ;
+    ex:1995 "0.02"^^xsd:float ;
+    ex:2000 "0.03"^^xsd:float ;
+    ex:2005 "0.03"^^xsd:float ;
+    ex:2010 "0.06"^^xsd:float ;
+    ex:country_name "Afghanistan" ;
+    ex:series_name "Barro-Lee: Average years of primary schooling, age 70-74, female" .
+
+ex:Educational_Attainment_Supplementary_Data_Barro_Lee__Average_years_of_primary_schooling__age_70_74__total a ex:Educational_Attainment_Supplementary_Data ;
+    ex:1985 "0.06"^^xsd:float ;
+    ex:1990 "0.15"^^xsd:float ;
+    ex:1995 "0.15"^^xsd:float ;
+    ex:2000 "0.25"^^xsd:float ;
+    ex:2005 "0.25"^^xsd:float ;
+    ex:2010 "0.37"^^xsd:float ;
+    ex:country_name "Afghanistan" ;
+    ex:series_name "Barro-Lee: Average years of primary schooling, age 70-74, total" .
+
+ex:Educational_Attainment_Supplementary_Data_Barro_Lee__Average_years_of_primary_schooling__age_75___female a ex:Educational_Attainment_Supplementary_Data ;
+    ex:1985 "0.01"^^xsd:float ;
+    ex:1990 "0.01"^^xsd:float ;
+    ex:1995 "0.01"^^xsd:float ;
+    ex:2000 "0.02"^^xsd:float ;
+    ex:2005 "0.02"^^xsd:float ;
+    ex:2010 "0.03"^^xsd:float ;
+    ex:country_name "Afghanistan" ;
+    ex:series_name "Barro-Lee: Average years of primary schooling, age 75+, female" .
+
+ex:Educational_Attainment_Supplementary_Data_Barro_Lee__Average_years_of_primary_schooling__age_75___total a ex:Educational_Attainment_Supplementary_Data ;
+    ex:1985 "0.06"^^xsd:float ;
+    ex:1990 "0.06"^^xsd:float ;
+    ex:1995 "0.11"^^xsd:float ;
+    ex:2000 "0.14"^^xsd:float ;
+    ex:2005 "0.21"^^xsd:float ;
+    ex:2010 "0.24"^^xsd:float ;
+    ex:country_name "Afghanistan" ;
+    ex:series_name "Barro-Lee: Average years of primary schooling, age 75+, total" .
+
+ex:Educational_Attainment_Supplementary_Data_Barro_Lee__Average_years_of_secondary_schooling__age_15_19__female a ex:Educational_Attainment_Supplementary_Data ;
+    ex:1985 "0.14"^^xsd:float ;
+    ex:1990 "0.15"^^xsd:float ;
+    ex:1995 "0.26"^^xsd:float ;
+    ex:2000 "0.05"^^xsd:float ;
+    ex:2005 "0.63"^^xsd:float ;
+    ex:2010 "1.67"^^xsd:float ;
+    ex:country_name "Afghanistan" ;
+    ex:series_name "Barro-Lee: Average years of secondary schooling, age 15-19, female" .
+
+ex:Educational_Attainment_Supplementary_Data_Barro_Lee__Average_years_of_secondary_schooling__age_15_19__total a ex:Educational_Attainment_Supplementary_Data ;
+    ex:1985 "0.26"^^xsd:float ;
+    ex:1990 "0.24"^^xsd:float ;
+    ex:1995 "0.52"^^xsd:float ;
+    ex:2000 "0.63"^^xsd:float ;
+    ex:2005 "1.09"^^xsd:float ;
+    ex:2010 "1.23"^^xsd:float ;
+    ex:country_name "Afghanistan" ;
+    ex:series_name "Barro-Lee: Average years of secondary schooling, age 15-19, total" .
+
+ex:Educational_Attainment_Supplementary_Data_Barro_Lee__Average_years_of_secondary_schooling__age_15___female a ex:Educational_Attainment_Supplementary_Data ;
+    ex:1985 "0.13"^^xsd:float ;
+    ex:1990 "0.17"^^xsd:float ;
+    ex:1995 "0.22"^^xsd:float ;
+    ex:2000 "0.22"^^xsd:float ;
+    ex:2005 "0.35"^^xsd:float ;
+    ex:2010 "0.63"^^xsd:float ;
+    ex:country_name "Afghanistan" ;
+    ex:series_name "Barro-Lee: Average years of secondary schooling, age 15+, female" .
+
+ex:Educational_Attainment_Supplementary_Data_Barro_Lee__Average_years_of_secondary_schooling__age_15___total a ex:Educational_Attainment_Supplementary_Data ;
+    ex:1985 "0.4"^^xsd:float ;
+    ex:1990 "0.44"^^xsd:float ;
+    ex:1995 "0.54"^^xsd:float ;
+    ex:2000 "0.65"^^xsd:float ;
+    ex:2005 "0.82"^^xsd:float ;
+    ex:2010 "1.0"^^xsd:float ;
+    ex:country_name "Afghanistan" ;
+    ex:series_name "Barro-Lee: Average years of secondary schooling, age 15+, total" .
+
+ex:Educational_Attainment_Supplementary_Data_Barro_Lee__Average_years_of_secondary_schooling__age_20_24__female a ex:Educational_Attainment_Supplementary_Data ;
+    ex:1985 "0.3"^^xsd:float ;
+    ex:1990 "0.27"^^xsd:float ;
+    ex:1995 "0.28"^^xsd:float ;
+    ex:2000 "0.43"^^xsd:float ;
+    ex:2005 "0.27"^^xsd:float ;
+    ex:2010 "0.96"^^xsd:float ;
+    ex:country_name "Afghanistan" ;
+    ex:series_name "Barro-Lee: Average years of secondary schooling, age 20-24, female" .
+
+ex:Educational_Attainment_Supplementary_Data_Barro_Lee__Average_years_of_secondary_schooling__age_20_24__total a ex:Educational_Attainment_Supplementary_Data ;
+    ex:1985 "0.81"^^xsd:float ;
+    ex:1990 "0.54"^^xsd:float ;
+    ex:1995 "0.52"^^xsd:float ;
+    ex:2000 "0.92"^^xsd:float ;
+    ex:2005 "1.03"^^xsd:float ;
+    ex:2010 "1.7"^^xsd:float ;
+    ex:country_name "Afghanistan" ;
+    ex:series_name "Barro-Lee: Average years of secondary schooling, age 20-24, total" .
+
+ex:Educational_Attainment_Supplementary_Data_Barro_Lee__Average_years_of_secondary_schooling__age_25_29__female a ex:Educational_Attainment_Supplementary_Data ;
+    ex:1985 "0.21"^^xsd:float ;
+    ex:1990 "0.3"^^xsd:float ;
+    ex:1995 "0.27"^^xsd:float ;
+    ex:2000 "0.28"^^xsd:float ;
+    ex:2005 "0.43"^^xsd:float ;
+    ex:2010 "0.13"^^xsd:float ;
+    ex:country_name "Afghanistan" ;
+    ex:series_name "Barro-Lee: Average years of secondary schooling, age 25-29, female" .
+
+ex:Educational_Attainment_Supplementary_Data_Barro_Lee__Average_years_of_secondary_schooling__age_25_29__total a ex:Educational_Attainment_Supplementary_Data ;
+    ex:1985 "0.7"^^xsd:float ;
+    ex:1990 "0.81"^^xsd:float ;
+    ex:1995 "0.54"^^xsd:float ;
+    ex:2000 "0.52"^^xsd:float ;
+    ex:2005 "0.93"^^xsd:float ;
+    ex:2010 "1.03"^^xsd:float ;
+    ex:country_name "Afghanistan" ;
+    ex:series_name "Barro-Lee: Average years of secondary schooling, age 25-29, total" .
+
+ex:Educational_Attainment_Supplementary_Data_Barro_Lee__Average_years_of_secondary_schooling__age_25___female a ex:Educational_Attainment_Supplementary_Data ;
+    ex:1985 "0.08"^^xsd:float ;
+    ex:1990 "0.13"^^xsd:float ;
+    ex:1995 "0.17"^^xsd:float ;
+    ex:2000 "0.21"^^xsd:float ;
+    ex:2005 "0.27"^^xsd:float ;
+    ex:2010 "0.25"^^xsd:float ;
+    ex:country_name "Afghanistan" ;
+    ex:series_name "Barro-Lee: Average years of secondary schooling, age 25+, female" .
+
+ex:Educational_Attainment_Supplementary_Data_Barro_Lee__Average_years_of_secondary_schooling__age_25___total a ex:Educational_Attainment_Supplementary_Data ;
+    ex:1985 "0.35"^^xsd:float ;
+    ex:1990 "0.45"^^xsd:float ;
+    ex:1995 "0.5"^^xsd:float ;
+    ex:2000 "0.53"^^xsd:float ;
+    ex:2005 "0.65"^^xsd:float ;
+    ex:2010 "0.76"^^xsd:float ;
+    ex:country_name "Afghanistan" ;
+    ex:series_name "Barro-Lee: Average years of secondary schooling, age 25+, total" .
+
+ex:Educational_Attainment_Supplementary_Data_Barro_Lee__Average_years_of_secondary_schooling__age_30_34__female a ex:Educational_Attainment_Supplementary_Data ;
+    ex:1985 "0.1"^^xsd:float ;
+    ex:1990 "0.21"^^xsd:float ;
+    ex:1995 "0.3"^^xsd:float ;
+    ex:2000 "0.27"^^xsd:float ;
+    ex:2005 "0.28"^^xsd:float ;
+    ex:2010 "0.43"^^xsd:float ;
+    ex:country_name "Afghanistan" ;
+    ex:series_name "Barro-Lee: Average years of secondary schooling, age 30-34, female" .
+
+ex:Educational_Attainment_Supplementary_Data_Barro_Lee__Average_years_of_secondary_schooling__age_30_34__total a ex:Educational_Attainment_Supplementary_Data ;
+    ex:1985 "0.52"^^xsd:float ;
+    ex:1990 "0.7"^^xsd:float ;
+    ex:1995 "0.81"^^xsd:float ;
+    ex:2000 "0.54"^^xsd:float ;
+    ex:2005 "0.52"^^xsd:float ;
+    ex:2010 "0.93"^^xsd:float ;
+    ex:country_name "Afghanistan" ;
+    ex:series_name "Barro-Lee: Average years of secondary schooling, age 30-34, total" .
+
+ex:Educational_Attainment_Supplementary_Data_Barro_Lee__Average_years_of_secondary_schooling__age_35_39__female a ex:Educational_Attainment_Supplementary_Data ;
+    ex:1985 "0.1"^^xsd:float ;
+    ex:1990 "0.1"^^xsd:float ;
+    ex:1995 "0.21"^^xsd:float ;
+    ex:2000 "0.3"^^xsd:float ;
+    ex:2005 "0.27"^^xsd:float ;
+    ex:2010 "0.28"^^xsd:float ;
+    ex:country_name "Afghanistan" ;
+    ex:series_name "Barro-Lee: Average years of secondary schooling, age 35-39, female" .
+
+ex:Educational_Attainment_Supplementary_Data_Barro_Lee__Average_years_of_secondary_schooling__age_35_39__total a ex:Educational_Attainment_Supplementary_Data ;
+    ex:1985 "0.52"^^xsd:float ;
+    ex:1990 "0.52"^^xsd:float ;
+    ex:1995 "0.7"^^xsd:float ;
+    ex:2000 "0.81"^^xsd:float ;
+    ex:2005 "0.54"^^xsd:float ;
+    ex:2010 "0.52"^^xsd:float ;
+    ex:country_name "Afghanistan" ;
+    ex:series_name "Barro-Lee: Average years of secondary schooling, age 35-39, total" .
+
+ex:Educational_Attainment_Supplementary_Data_Barro_Lee__Average_years_of_secondary_schooling__age_40_44__female a ex:Educational_Attainment_Supplementary_Data ;
+    ex:1985 "0.03"^^xsd:float ;
+    ex:1990 "0.1"^^xsd:float ;
+    ex:1995 "0.11"^^xsd:float ;
+    ex:2000 "0.21"^^xsd:float ;
+    ex:2005 "0.3"^^xsd:float ;
+    ex:2010 "0.27"^^xsd:float ;
+    ex:country_name "Afghanistan" ;
+    ex:series_name "Barro-Lee: Average years of secondary schooling, age 40-44, female" .
+
+ex:Educational_Attainment_Supplementary_Data_Barro_Lee__Average_years_of_secondary_schooling__age_40_44__total a ex:Educational_Attainment_Supplementary_Data ;
+    ex:1985 "0.15"^^xsd:float ;
+    ex:1990 "0.52"^^xsd:float ;
+    ex:1995 "0.53"^^xsd:float ;
+    ex:2000 "0.7"^^xsd:float ;
+    ex:2005 "0.81"^^xsd:float ;
+    ex:2010 "0.55"^^xsd:float ;
+    ex:country_name "Afghanistan" ;
+    ex:series_name "Barro-Lee: Average years of secondary schooling, age 40-44, total" .
+
+ex:Educational_Attainment_Supplementary_Data_Barro_Lee__Average_years_of_secondary_schooling__age_45_49__female a ex:Educational_Attainment_Supplementary_Data ;
+    ex:1985 "0.03"^^xsd:float ;
+    ex:1990 "0.03"^^xsd:float ;
+    ex:1995 "0.11"^^xsd:float ;
+    ex:2000 "0.11"^^xsd:float ;
+    ex:2005 "0.21"^^xsd:float ;
+    ex:2010 "0.3"^^xsd:float ;
+    ex:country_name "Afghanistan" ;
+    ex:series_name "Barro-Lee: Average years of secondary schooling, age 45-49, female" .
+
+ex:Educational_Attainment_Supplementary_Data_Barro_Lee__Average_years_of_secondary_schooling__age_45_49__total a ex:Educational_Attainment_Supplementary_Data ;
+    ex:1985 "0.15"^^xsd:float ;
+    ex:1990 "0.15"^^xsd:float ;
+    ex:1995 "0.53"^^xsd:float ;
+    ex:2000 "0.53"^^xsd:float ;
+    ex:2005 "0.7"^^xsd:float ;
+    ex:2010 "0.81"^^xsd:float ;
+    ex:country_name "Afghanistan" ;
+    ex:series_name "Barro-Lee: Average years of secondary schooling, age 45-49, total" .
+
+ex:Educational_Attainment_Supplementary_Data_Barro_Lee__Average_years_of_secondary_schooling__age_50_54__female a ex:Educational_Attainment_Supplementary_Data ;
+    ex:1985 "0.01"^^xsd:float ;
+    ex:1990 "0.03"^^xsd:float ;
+    ex:1995 "0.03"^^xsd:float ;
+    ex:2000 "0.11"^^xsd:float ;
+    ex:2005 "0.11"^^xsd:float ;
+    ex:2010 "0.21"^^xsd:float ;
+    ex:country_name "Afghanistan" ;
+    ex:series_name "Barro-Lee: Average years of secondary schooling, age 50-54, female" .
+
+ex:Educational_Attainment_Supplementary_Data_Barro_Lee__Average_years_of_secondary_schooling__age_50_54__total a ex:Educational_Attainment_Supplementary_Data ;
+    ex:1985 "0.09"^^xsd:float ;
+    ex:1990 "0.15"^^xsd:float ;
+    ex:1995 "0.15"^^xsd:float ;
+    ex:2000 "0.53"^^xsd:float ;
+    ex:2005 "0.53"^^xsd:float ;
+    ex:2010 "0.7"^^xsd:float ;
+    ex:country_name "Afghanistan" ;
+    ex:series_name "Barro-Lee: Average years of secondary schooling, age 50-54, total" .
+
+ex:Education_Expenditure_Supplementary_Data_54b07da3b0c7d242a121d851ae1610ef a ex:Education_Expenditure_Supplementary_Data ;
+    ex:1995 "5.5"^^xsd:float ;
+    ex:2000 "5.3"^^xsd:float ;
+    ex:2005 "5.6"^^xsd:float ;
+    ex:2009 "5.5"^^xsd:float ;
+    ex:2010 "5.2"^^xsd:float ;
+    ex:2011 "5.2"^^xsd:float ;
+    ex:country "Switzerland" ;
+    ex:direct_expenditure_type "Public" ;
+    ex:institute_type "All Institutions " .
+
+ex:Education_Expenditure_Supplementary_Data_87000457e602b9c50a165b30a40ea76e a ex:Education_Expenditure_Supplementary_Data ;
+    ex:1995 "5.8"^^xsd:float ;
+    ex:2000 "5.7"^^xsd:float ;
+    ex:2005 "5.6"^^xsd:float ;
+    ex:2009 "5.8"^^xsd:float ;
+    ex:2010 "5.8"^^xsd:float ;
+    ex:2011 "5.6"^^xsd:float ;
+    ex:country "France" ;
+    ex:direct_expenditure_type "Public" ;
+    ex:institute_type "All Institutions " .
+
+ex:Education_Expenditure_Supplementary_Data_a5b70b2558c775b4884b3c837ed4236e a ex:Education_Expenditure_Supplementary_Data ;
+    ex:1995 "4.1"^^xsd:float ;
+    ex:2000 "4.0"^^xsd:float ;
+    ex:2005 "3.8"^^xsd:float ;
+    ex:2009 "3.8"^^xsd:float ;
+    ex:2010 "3.8"^^xsd:float ;
+    ex:2011 "3.7"^^xsd:float ;
+    ex:country "France" ;
+    ex:direct_expenditure_type "Public" ;
+    ex:institute_type "Elementary and Secondary Institutions " .
+
+ex:Education_Expenditure_Supplementary_Data_5ebf28c8317b44adf4450f0910c42924 a ex:Education_Expenditure_Supplementary_Data ;
+    ex:1995 "5.8"^^xsd:float ;
+    ex:2000 "5.2"^^xsd:float ;
+    ex:2005 "4.8"^^xsd:float ;
+    ex:2009 "5.0"^^xsd:float ;
+    ex:2010 "5.2"^^xsd:float ;
+    ex:country "Canada" ;
+    ex:direct_expenditure_type "Public" ;
+    ex:institute_type "All Institutions " .
+
+ex:Education_Expenditure_Supplementary_Data_843e4868c3c280e0c756b13328f19c34 a ex:Education_Expenditure_Supplementary_Data ;
+    ex:2000 "6.6"^^xsd:float ;
+    ex:2005 "6.2"^^xsd:float ;
+    ex:2009 "5.8"^^xsd:float ;
+    ex:2010 "5.9"^^xsd:float ;
+    ex:2011 "5.6"^^xsd:float ;
+    ex:country "Israel" ;
+    ex:direct_expenditure_type "Public" ;
+    ex:institute_type "All Institutions " .
+
+ex:Education_Expenditure_Supplementary_Data_875587c46a205f3d3f11213f20db2ed3 a ex:Education_Expenditure_Supplementary_Data ;
+    ex:1995 "4.0"^^xsd:float ;
+    ex:2000 "3.3"^^xsd:float ;
+    ex:2005 "3.3"^^xsd:float ;
+    ex:2009 "3.4"^^xsd:float ;
+    ex:2010 "3.6"^^xsd:float ;
+    ex:country "Canada" ;
+    ex:direct_expenditure_type "Public" ;
+    ex:institute_type "Elementary and Secondary Institutions " .
+
+ex:Education_Expenditure_Supplementary_Data_bce1c17699e605f8bd8b79b21d038f53 a ex:Education_Expenditure_Supplementary_Data ;
+    ex:1995 "3.6"^^xsd:float ;
+    ex:2000 "3.5"^^xsd:float ;
+    ex:2005 "3.4"^^xsd:float ;
+    ex:2009 "3.6"^^xsd:float ;
+    ex:2010 "3.6"^^xsd:float ;
+    ex:2011 "3.6"^^xsd:float ;
+    ex:country "Japan" ;
+    ex:direct_expenditure_type "Public" ;
+    ex:institute_type "All Institutions " .
+
+ex:Education_Expenditure_Supplementary_Data_9e18476f4792ae6d3c4beba729f91396 a ex:Education_Expenditure_Supplementary_Data ;
+    ex:1995 "4.6"^^xsd:float ;
+    ex:2000 "4.5"^^xsd:float ;
+    ex:2005 "5.0"^^xsd:float ;
+    ex:2009 "5.3"^^xsd:float ;
+    ex:2010 "5.9"^^xsd:float ;
+    ex:2011 "5.6"^^xsd:float ;
+    ex:country "United Kingdom" ;
+    ex:direct_expenditure_type "Public" ;
+    ex:institute_type "All Institutions " .
+
